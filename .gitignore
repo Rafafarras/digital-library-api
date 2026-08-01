@@ -1,0 +1,14 @@
+# Abaikan file konfigurasi rahasia
+.env
+
+# Abaikan file binary hasil build Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+
+# Abaikan folder IDE/Editor
+.vscode/
+.idea/
